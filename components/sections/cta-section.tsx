@@ -6,7 +6,7 @@ export function CtaSection() {
     <section className="relative border-t border-[var(--color-border)] bg-[var(--color-bg-raised)] overflow-hidden">
       <div className="absolute inset-0 bp-grid opacity-20 pointer-events-none" />
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10 py-24 text-center">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--color-accent)] mb-4">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--color-accent-light)] mb-4">
           Get In Touch
         </p>
         <h2 className="mx-auto max-w-2xl font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-semibold text-balance leading-[1.1]">

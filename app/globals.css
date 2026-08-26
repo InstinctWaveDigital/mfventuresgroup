@@ -8,11 +8,15 @@
   --color-border-strong: #c7d2dc;
 
   /* Brand — pulled directly from the logo */
-  --color-accent: #00306b; 
-  --color-accent-light: #0b7fc6; 
-  --color-brand: #f18124; 
-  --color-brand-light: #c96a16; 
-  --color-accent-dim: #f1812415; 
+  --color-brand: #00306b;        /* deep navy, from the wordmark */
+  --color-brand-light: #0b7fc6;  /* bright blue, from the ring gradient */
+  --color-accent: #f18124;       /* orange, from the ring gradient — button
+                                     fills and decorative use ONLY; too low
+                                     contrast on white to use as text */
+  --color-accent-light: #b85d14; /* deep, readable orange — the one to use
+                                     for text, icons, links on light
+                                     backgrounds (passes WCAG AA at 4.5:1+) */
+  --color-accent-dim: #f1812415;
 
 
   --color-text: #0a1b2e;
@@ -139,7 +143,7 @@ body {
 
 /* Visible keyboard focus, everywhere */
 :focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 2px solid var(--color-accent-light);
   outline-offset: 3px;
   border-radius: 2px;
 }

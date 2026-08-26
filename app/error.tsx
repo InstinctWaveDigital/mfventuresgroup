@@ -34,7 +34,7 @@ export default function Error({
         </p>
         <button
           onClick={reset}
-          className="mt-8 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] px-6 py-3.5 bg-[var(--color-accent)] text-[#e1e7ec] hover:bg-[var(--color-accent-light)] transition-colors"
+          className="mt-8 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] px-6 py-3.5 bg-[var(--color-accent)] text-[var(--color-text)] hover:bg-[var(--color-accent-light)] transition-colors"
         >
           Try Again
         </button>

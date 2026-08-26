@@ -1,19 +1,34 @@
-// The legacy About page displayed an ISO certification graphic
-// (filename: "ISO-certificate-MF-VENTURES-SERVICES-LTD.png") but the
-// specific ISO standard, scope and certifying body were not legible/stated
-// in the recovered content. Flagged for client confirmation — see
-// CONTENT_REVIEW.md. Not asserting a specific standard until confirmed.
+// VERIFIED — read directly off the certificate graphic, confirmed via
+// screenshot of the live About page after domain access was restored.
+// See CONTENT_REVIEW.md and public/images/certifications/ for the source
+// images (screenshot-resolution; request the original file from the
+// client for a print-quality version).
 
 export type Certification = {
   id: string;
-  name: string;
+  standard: string;
+  certificateNumber: string;
+  scope: string[];
+  issueDate: string;
+  expiryDate: string;
   status: "confirmed" | "pending-confirmation";
+  certificateImage: string;
+  badgeImage: string;
 };
 
 export const certifications: Certification[] = [
   {
-    id: "iso-cert",
-    name: "ISO Certification (standard pending confirmation)",
-    status: "pending-confirmation",
+    id: "iso-9001-2015",
+    standard: "ISO 9001:2015 — Quality Management Systems",
+    certificateNumber: "0120215277",
+    scope: [
+      "Major Equipment / Material Supply Services",
+      "Heavy Duty Equipment Hire & Leasing",
+    ],
+    issueDate: "2023-09-26",
+    expiryDate: "2026-09-25",
+    status: "confirmed",
+    certificateImage: "/images/certifications/iso-9001-certificate.png",
+    badgeImage: "/images/certifications/iso-9001-badge.png",
   },
 ];

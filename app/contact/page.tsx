@@ -49,7 +49,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid gap-16 lg:grid-cols-[1fr_1.2fr]">
           <div className="space-y-10">
             <div className="flex gap-4">
-              <MapPin size={20} className="shrink-0 mt-1 text-[var(--color-accent)]" />
+              <MapPin size={20} className="shrink-0 mt-1 text-[var(--color-accent-light)]" />
               <div>
                 <p className="font-mono text-xs uppercase tracking-[0.1em] text-[var(--color-text-muted)] mb-1">
                   Office
@@ -65,7 +65,7 @@ export default function ContactPage() {
             </div>
 
             <div className="flex gap-4">
-              <Phone size={20} className="shrink-0 mt-1 text-[var(--color-accent)]" />
+              <Phone size={20} className="shrink-0 mt-1 text-[var(--color-accent-light)]" />
               <div>
                 <p className="font-mono text-xs uppercase tracking-[0.1em] text-[var(--color-text-muted)] mb-1">
                   Phone
@@ -84,7 +84,7 @@ export default function ContactPage() {
 
             {site.contact.email && (
               <div className="flex gap-4">
-                <Mail size={20} className="shrink-0 mt-1 text-[var(--color-accent)]" />
+                <Mail size={20} className="shrink-0 mt-1 text-[var(--color-accent-light)]" />
                 <div>
                   <p className="font-mono text-xs uppercase tracking-[0.1em] text-[var(--color-text-muted)] mb-1">
                     Email
@@ -100,7 +100,7 @@ export default function ContactPage() {
             )}
 
             <div className="flex gap-4">
-              <Clock size={20} className="shrink-0 mt-1 text-[var(--color-accent)]" />
+              <Clock size={20} className="shrink-0 mt-1 text-[var(--color-accent-light)]" />
               <div>
                 <p className="font-mono text-xs uppercase tracking-[0.1em] text-[var(--color-text-muted)] mb-1">
                   Hours

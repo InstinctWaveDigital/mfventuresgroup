@@ -6,6 +6,10 @@ export const leadership = {
   credentials: "DFCISM, FCIA",
   title: "Founder & Lead",
   yearsExperience: 22,
+  // Screenshot-resolution — recovered from the live About page after
+  // domain access was restored. Request the original file from the
+  // client for a print-quality version.
+  photo: "/images/leadership/fred-afor-george.png",
   education: [
     "B.Eng., Mechanical Engineering — University of Benin",
     "Master's degree (professional)",

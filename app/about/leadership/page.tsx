@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { buildMetadata, breadcrumbJsonLd } from "@/lib/seo";
 import { site } from "@/data/site";
 import { leadership } from "@/data/leadership";
@@ -42,19 +43,31 @@ export default function LeadershipPage() {
       />
 
       <section className="border-b border-[var(--color-border)]">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10 pt-20 pb-16">
-          <TitleBlock
-            fields={[
-              { label: "Doc", value: "Leadership Profile" },
-              { label: "Years", value: String(leadership.yearsExperience) },
-            ]}
-          />
-          <h1 className="mt-8 font-[family-name:var(--font-display)] text-4xl sm:text-5xl font-semibold leading-[1.05]">
-            {leadership.name}
-          </h1>
-          <p className="mt-2 font-mono text-sm text-[var(--color-text-muted)] uppercase tracking-[0.1em]">
-            {leadership.credentials} — {leadership.title}
-          </p>
+        <div className="mx-auto max-w-7xl px-6 lg:px-10 pt-20 pb-16 grid gap-10 sm:grid-cols-[auto_1fr] items-start">
+          <div className="relative w-40 h-52 sm:w-48 sm:h-64 overflow-hidden tick-corners bg-[var(--color-surface)] shrink-0">
+            <Image
+              src={leadership.photo}
+              alt={leadership.name}
+              fill
+              sizes="192px"
+              className="object-cover"
+              priority
+            />
+          </div>
+          <div>
+            <TitleBlock
+              fields={[
+                { label: "Doc", value: "Leadership Profile" },
+                { label: "Years", value: String(leadership.yearsExperience) },
+              ]}
+            />
+            <h1 className="mt-8 font-[family-name:var(--font-display)] text-4xl sm:text-5xl font-semibold leading-[1.05]">
+              {leadership.name}
+            </h1>
+            <p className="mt-2 font-mono text-sm text-[var(--color-text-muted)] uppercase tracking-[0.1em]">
+              {leadership.credentials} — {leadership.title}
+            </p>
+          </div>
         </div>
       </section>
 

@@ -5,6 +5,7 @@ import { site } from "@/data/site";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { TitleBlock } from "@/components/ui/title-block";
 import { CtaSection } from "@/components/sections/cta-section";
+import { CertificationsSection } from "@/components/sections/certifications-section";
 
 export const metadata: Metadata = buildMetadata({
   title: "About MF Ventures Services Limited | Engineering & Procurement Partner",
@@ -65,13 +66,15 @@ export default function AboutPage() {
             </p>
             <Link
               href="/about/leadership"
-              className="mt-4 inline-block font-mono text-xs uppercase tracking-[0.14em] text-[var(--color-accent-light)] hover:text-[var(--color-accent)]"
+              className="mt-4 inline-block font-mono text-xs uppercase tracking-[0.14em] text-[var(--color-accent-light)] hover:text-[var(--color-brand)]"
             >
               Read leadership profile →
             </Link>
           </div>
         </div>
       </section>
+
+      <CertificationsSection />
 
       <CtaSection />
     </>

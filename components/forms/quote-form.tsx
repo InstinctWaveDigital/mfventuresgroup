@@ -47,7 +47,7 @@ export function QuoteForm() {
   }
 
   const inputClass =
-    "w-full bg-transparent border border-[var(--color-border-strong)] px-4 py-3 text-sm text-[var(--color-text)] placeholder:text-[var(--color-text-muted)] focus-visible:border-[var(--color-accent)] focus:outline-none";
+    "w-full bg-transparent border border-[var(--color-border-strong)] px-4 py-3 text-sm text-[var(--color-text)] placeholder:text-[var(--color-text-muted)] focus-visible:border-[var(--color-accent-light)] focus:outline-none";
   const labelClass =
     "block font-mono text-xs uppercase tracking-[0.1em] text-[var(--color-text-muted)] mb-2";
 
@@ -148,7 +148,7 @@ export function QuoteForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] px-6 py-3.5 bg-[var(--color-accent)] text-[#e1e7ec] hover:bg-[var(--color-accent-light)] transition-colors disabled:opacity-60"
+        className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] px-6 py-3.5 bg-[var(--color-accent)] text-[var(--color-text)] hover:bg-[var(--color-accent-light)] transition-colors disabled:opacity-60"
       >
         {status === "submitting" ? "Sending…" : "Request a Quote"}
       </button>

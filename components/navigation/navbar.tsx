@@ -56,7 +56,7 @@ export function Navbar() {
         <div className="flex items-center gap-4">
           <Link
             href={site.primaryCta.href}
-            className="hidden md:inline-flex items-center font-mono text-xs uppercase tracking-[0.14em] bg-[var(--color-accent)] text-[var(--color-border)] px-5 py-2.5 hover:bg-[var(--color-accent-light)] transition-colors"
+            className="hidden md:inline-flex items-center font-mono text-xs uppercase tracking-[0.14em] bg-[var(--color-accent)] text-[var(--color-text)] px-5 py-2.5 hover:bg-[var(--color-accent-light)] transition-colors"
           >
             {site.primaryCta.label}
           </Link>
@@ -86,7 +86,7 @@ export function Navbar() {
             ))}
             <Link
               href={site.primaryCta.href}
-              className="mt-4 inline-flex items-center justify-center font-mono text-xs uppercase tracking-[0.14em] bg-[var(--color-accent)] text-[var(--color-border)] px-5 py-3.5"
+              className="mt-4 inline-flex items-center justify-center font-mono text-xs uppercase tracking-[0.14em] bg-[var(--color-accent)] text-[var(--color-text)] px-5 py-3.5"
             >
               {site.primaryCta.label}
             </Link>

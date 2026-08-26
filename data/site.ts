@@ -1,7 +1,9 @@
 // VERIFIED — recovered from the client's original site content
 // (cached copies of mfventuresgroup.com/about-us, /contact-us; the live
 // root domain has since been taken over by unrelated third-party content
-// and is no longer the client's website).
+// and is no longer the client's website). Email confirmed via screenshot
+// of the live contact page footer, captured after domain access was
+// restored — see CONTENT_REVIEW.md.
 
 export const site = {
   name: "MF Ventures Services Limited",
@@ -21,7 +23,7 @@ export const site = {
       country: "Nigeria",
     },
     phones: ["+234 803 794 7849", "+234 806 379 7722", "+234 806 393 7722"],
-    email: null as string | null,
+    email: "info@mfventuresgroup.com" as string | null,
     hours: "Mon – Sat: 7:00 – 18:00",
   },
 
